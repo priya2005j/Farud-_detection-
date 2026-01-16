@@ -1,0 +1,8 @@
+upi_id,name,phone,bank,account_age_years,isFraud
+priya@upi,Priya Dharshini,9876543210,SBI,4,0
+rahul@upi,Rahul Kumar,9123456780,HDFC,1,0
+spam123@upi,Unknown User,9999999999,Unknown,0,1
+arun@upi,Arun Raj,9345678123,ICICI,3,0
+fraudster@upi,Fraud Account,8888888888,Unknown,0,1
+kavya@upi,Kavya S,9786453120,Axis,2,0
+scamupi@upi,Scam Alert,7777777777,Unknown,0,1
